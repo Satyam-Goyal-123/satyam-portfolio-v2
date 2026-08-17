@@ -1,0 +1,13 @@
+/**
+ * futuristic theme tokens.
+ *
+ * Placeholder for Phase 1 — the foundation only. Real theme-specific
+ * palette, typography, and spacing overrides are established during that
+ * theme's implementation phase (Phase 4/6/7/8/9), not here.
+ *
+ * These override styles/base-tokens.css when data-theme="futuristic" is set on
+ * the document root by the ThemeProvider.
+ */
+[data-theme='futuristic'] {
+  /* intentionally empty in Phase 1 */
+}

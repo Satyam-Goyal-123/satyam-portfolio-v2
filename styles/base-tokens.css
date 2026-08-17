@@ -1,0 +1,49 @@
+/**
+ * Base tokens: cross-theme fallback values and structural variables that
+ * every theme either uses directly or overrides. Each theme's own token
+ * file (styles/themes/<theme>.css) overrides these when it is active.
+ */
+:root {
+  /* Color */
+  --color-background: #ffffff;
+  --color-foreground: #111111;
+  --color-surface: #111111;
+  --color-text-on-surface: #ffffff;
+  --color-accent: #4b4b4b;
+  --color-muted: #6b6b6b;
+  --color-border: #dcdcdc;
+
+  /* Typography */
+  --font-body: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: var(--font-body);
+  --font-mono: 'SFMono-Regular', Consolas, monospace;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2.5rem;
+  --space-6: 4rem;
+
+  /* Motion */
+  --motion-duration-fast: 150ms;
+  --motion-duration-base: 300ms;
+  --motion-duration-slow: 600ms;
+  --motion-easing: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Breakpoints (referenced from JS via matchMedia, kept here as the
+     single source of truth for the numeric values) */
+  --bp-sm: 480px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-duration-fast: 0ms;
+    --motion-duration-base: 0ms;
+    --motion-duration-slow: 0ms;
+  }
+}

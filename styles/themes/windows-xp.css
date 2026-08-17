@@ -1,0 +1,13 @@
+/**
+ * windows-xp theme tokens.
+ *
+ * Placeholder for Phase 1 — the foundation only. Real theme-specific
+ * palette, typography, and spacing overrides are established during that
+ * theme's implementation phase (Phase 4/6/7/8/9), not here.
+ *
+ * These override styles/base-tokens.css when data-theme="windows-xp" is set on
+ * the document root by the ThemeProvider.
+ */
+[data-theme='windows-xp'] {
+  /* intentionally empty in Phase 1 */
+}

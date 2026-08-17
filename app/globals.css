@@ -1,0 +1,48 @@
+@import '../styles/base-tokens.css';
+@import '../styles/themes/monochrome.css';
+@import '../styles/themes/windows-xp.css';
+@import '../styles/themes/futuristic.css';
+@import '../styles/themes/anime.css';
+@import '../styles/themes/retro.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-body);
+}
+
+img,
+video {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+/* Respect the user's OS-level motion preference globally as a baseline;
+   individual components still consult useReducedMotion() for JS-driven
+   animation decisions. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
